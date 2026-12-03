@@ -1,122 +1,67 @@
-<div align="center">
+<img src="assets/header.svg" width="100%" alt="Harsh Verma. Data science and machine learning. Mumbai. The Mumbai skyline at night in comic halftone, with the sea link, a local train and the moon, and a glitch running through it.">
 
-# Harsh Verma
+<p align="center"><b>Every model is wrong. Mine are less wrong.</b><br>
+The difference is measurable, and I measured it.</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&pause=1200&color=A0AEC0&center=true&vCenter=true&width=620&lines=Aspiring+Data+Scientist+%2F+Applied+Scientist;Machine+Learning+%7C+Statistical+Modeling+%7C+Cloud;Learning+the+math%2C+not+just+the+API." alt="Typing SVG" />
+<img src="assets/divider-1.svg" width="100%" alt="">
 
-<p>
-  <a href="https://linkedin.com/in/harsh-verma-9aa095224/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:harshkrish2323@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a>
-  <a href="https://x.com/RealHarsh_VV"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" /></a>
+<h2><img src="assets/head-models.svg" height="46" alt="Models, corrected"></h2>
+
+<p align="center">
+<a href="https://github.com/HarshReaver/BCG-X-CustomerChurn"><img src="assets/card-churn.svg" width="49%" alt="Customer churn prediction. Churn recall 43.7%, up from 8.2%. The baseline let nine in ten leaving customers walk out unnoticed. That was corrected."></a>
+<a href="https://github.com/HarshReaver/Loan-Approval-Predictor"><img src="assets/card-loan.svg" width="49%" alt="Loan approval prediction. 90.3% hold-out accuracy, F1 0.933. Eight classifiers; I kept the only one that could explain itself."></a>
+<a href="https://github.com/HarshReaver/Learning-Python"><img src="assets/card-summarizer.svg" width="49%" alt="Dialogue summarizer. T5-small fine-tuned on 4,000 SAMSum dialogues, served through FastAPI."></a>
+<a href="https://github.com/HarshReaver/Learning-Python"><img src="assets/card-scratch.svg" width="49%" alt="ML from scratch. Linear and logistic regression and KNN from NumPy up, with zero scikit-learn imports."></a>
 </p>
 
-</div>
+<img src="assets/divider-2.svg" width="100%" alt="">
 
----
+<h2><img src="assets/head-builds.svg" height="46" alt="Built. Shipped. Still running."></h2>
 
-## About
+<p align="center">
+<a href="https://marvel.harver.in"><img src="assets/tile-marvel.svg" width="49%" alt="Marvel Timelines, marvel.harver.in: every Marvel screen timeline, untangled into story order and release order."></a>
+<a href="https://binge.harver.in"><img src="assets/tile-binge.svg" width="49%" alt="Binge Log, binge.harver.in: every anime, film and web series I have watched, with the latest titles shown live."></a>
+<a href="https://stash.harver.in"><img src="assets/tile-stash.svg" width="49%" alt="Exam Stash, stash.harver.in: previous-year papers, question banks and notes for TCET IT."></a>
+<a href="https://harshreaver.github.io/DS-Interview-Prep-Sheet/"><img src="assets/tile-prep.svg" width="49%" alt="DS Interview Prep Sheet: every free data science interview question worth asking, with a plan for each day."></a>
+</p>
 
-B.E. Information Technology student at TCET, Mumbai — interested in machine learning, statistical modeling, and building data-driven systems. Former **Beta Microsoft Learn Student Ambassador**.
+<h3><img src="assets/head-smaller.svg" height="40" alt="Smaller builds"></h3>
 
-Preparing for **GATE DA (Data Science & AI)**, so I'm actively working through the core topics that make ML actually make sense — the math, the algorithms, and the theory behind the tooling.
+<p align="center">
+<a href="https://harshreaver.github.io/Resume-Builder/"><img src="assets/small-resume.svg" width="32%" alt="Resume Builder: type, and an A4 resume assembles itself."></a>
+<a href="https://harshreaver.github.io/Form-Photo-Fixer/"><img src="assets/small-photo.svg" width="32%" alt="Form Photo Fixer: exact pixels and kilobytes for form photos, offline."></a>
+<a href="https://harshreaver.github.io/Bill-Book/"><img src="assets/small-bill.svg" width="32%" alt="Bill Book: shop billing with tax to the paisa and a UPI QR code, offline."></a>
+<a href="https://harshreaver.github.io/Auto-Rally/"><img src="assets/small-rally.svg" width="32%" alt="Auto Rally: three laps of auto-rickshaw racing, installable and offline."></a>
+<a href="https://github.com/HarshReaver/Tab-Goblin"><img src="assets/small-goblin.svg" width="32%" alt="Tab Goblin, a Chrome extension that puts abandoned tabs to sleep."></a>
+<a href="https://github.com/HarshReaver/Style-Spy"><img src="assets/small-spy.svg" width="32%" alt="Style Spy, a Chrome extension that reads any site's colours and fonts as CSS variables."></a>
+</p>
 
-```text
-Linear Algebra       →  matrix ops, eigenvalues, SVD, PCA foundations
-Probability & Stats  →  Bayesian thinking, distributions, hypothesis testing
-Calculus & Optim.    →  gradients, convexity, gradient descent
-DSA & Programming    →  arrays, trees, graphs, searching, sorting, complexity
-Machine Learning     →  supervised/unsupervised, model selection, evaluation
-AI Fundamentals      →  search, reasoning, knowledge representation
-```
+<img src="assets/divider-3.svg" width="100%" alt="">
 
----
+<h2><img src="assets/head-origin.svg" height="46" alt="Origin"></h2>
 
-## Tech Stack
+<img src="assets/origin.svg" width="100%" alt="Origin, drawn as a local train line: 2023, B.E. Information Technology at TCET, CGPA 9.25. July 2024, Microsoft Learn Student Ambassador. November 2025, Azure AI Fundamentals (AI-900). December 2025, Network Engineer Intern at TechFlex Solutions. October 2026, MLOps Engineer Associate (AI-300).">
 
-**Languages**
+<img src="assets/achievements.svg" width="100%" alt="Achievement get! GATE 2026 (CS), All India Rank 15,677. Naukri Campus Young Turks 2026, 93.35 percentile. LeetCode problems solved, refreshed daily.">
 
-[![Languages](https://skillicons.dev/icons?i=python,cpp,html,css&theme=dark&perline=8)](https://skillicons.dev)
+<p align="center"><sub>Credentials, for the sceptical: <a href="https://learn.microsoft.com/api/credentials/share/en-gb/HarshVerma-0182/7465C26F851FFECD?sharingId=studentamb_380718">AI-900</a> · <a href="https://learn.microsoft.com/api/credentials/share/en-us/HarshVerma-0182/13A0922283852570?sharingId=studentamb_380718">AI-300</a></sub></p>
 
-**Databases**
+<img src="assets/divider-1.svg" width="100%" alt="">
 
-[![Databases](https://skillicons.dev/icons?i=mongodb,mysql&theme=dark&perline=8)](https://skillicons.dev)
+<h2><img src="assets/head-offduty.svg" height="46" alt="Off duty"></h2>
 
-**Cloud, Tools & OS**
+<img src="assets/offduty.svg" width="100%" alt="Off duty, as a quest log. Anime and webtoons, ongoing: purely for fun. Video games, a few finished: horror, stealth, open worlds, and Minecraft. Japanese, in progress. Typing, for sport: Monkeytype.">
 
-[![Tools](https://skillicons.dev/icons?i=azure,linux,ubuntu,git,github,vscode&theme=dark&perline=8)](https://skillicons.dev)
+<h2><img src="assets/head-elsewhere.svg" height="46" alt="Elsewhere"></h2>
 
-**Data Science & ML**
+<p>
+<a href="https://www.linkedin.com/in/harsh-verma007/"><img src="assets/link-linkedin.svg" height="42" alt="LinkedIn"></a>
+<a href="https://leetcode.com/u/HarshVVVV/"><img src="assets/link-leetcode.svg" height="42" alt="LeetCode"></a>
+<a href="https://www.instagram.com/harsvrrrr/"><img src="assets/link-instagram.svg" height="42" alt="Instagram"></a>
+</p>
 
-<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" /> <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" /> <img src="https://img.shields.io/badge/Matplotlib-11557c?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/Seaborn-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white" />
+The full file, the resume and a direct line: **[harver.in](https://harver.in)**.
 
-**AI Tools**
+<img src="assets/divider-2.svg" width="100%" alt="">
 
-<img src="https://img.shields.io/badge/ChatGPT-74aa9c?style=flat-square&logo=openai&logoColor=white" /> <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" /> <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white" /> <img src="https://img.shields.io/badge/Perplexity-20808D?style=flat-square&logo=perplexity&logoColor=white" /> <img src="https://img.shields.io/badge/Grok-000000?style=flat-square&logo=xai&logoColor=white" /> <img src="https://img.shields.io/badge/GitHub_Copilot-000000?style=flat-square&logo=githubcopilot&logoColor=white" /> <img src="https://img.shields.io/badge/Copilot-0078D4?style=flat-square&logo=microsoft&logoColor=white" />
-
----
-
-## Projects
-
-### [Loan Approval Predictor](https://github.com/HarshReaver/Loan-Approval-Predictor)
-
-A supervised ML project that predicts whether a loan application should be approved or rejected based on applicant data.
-
-The notebook goes through the complete pipeline — EDA, missing value handling, feature encoding, training and comparing five classifiers, and interpreting results via confusion matrices and feature importance plots. The goal was less about hitting a metric and more about understanding what each step actually does and why model choices matter.
-
-`Python` `Scikit-learn` `Pandas` `Matplotlib` `SVM` `Random Forest` `XGBoost` `Jupyter`
-
----
-
-### [Dynamic-RRF](https://github.com/HarshReaver/VA-RRF)
-
-Research paper implementation exploring dynamic Reciprocal Rank Fusion (RRF) for information retrieval and ranking systems.
-
-`Python` `Information Retrieval` `Ranking`
-
----
-
-### [Zen Yoga Library](https://github.com/HarshReaver/Zen-Yoga-Library)
-
-A structured library of yoga poses categorised by difficulty level — built as a clean, navigable web interface.
-
-`HTML` `CSS` `JavaScript`
-
----
-
-<!--
-===================================================================
-ARCHIVED TECH — uncomment when actively using
-===================================================================
-
-Languages & Frameworks:
-  C, JavaScript, TailwindCSS, Bash, PowerShell, LaTeX, MATLAB, Markdown
-  <img src="https://skillicons.dev/icons?i=c,javascript,tailwindcss,bash,powershell,markdown,latex,matlab&theme=dark" />
-
-ML / Deep Learning:
-  PyTorch
-  <img src="https://skillicons.dev/icons?i=pytorch&theme=dark" />
-
-Additional Databases & Tools:
-  Redis, DynamoDB, Cassandra, Postman, NPM, PyCharm, Replit
-  <img src="https://skillicons.dev/icons?i=redis,dynamodb,cassandra,postman,npm,pycharm,replit&theme=dark" />
-
-Cloud & Platforms:
-  AWS, GCP, Kali Linux, Netlify, Vercel, WordPress, AutoCAD
-  <img src="https://skillicons.dev/icons?i=aws,gcp,kali,netlify,vercel,wordpress,autocad&theme=dark" />
-
-CI/CD:
-  GitHub Actions, GitHub Pages
-  <img src="https://skillicons.dev/icons?i=githubactions&theme=dark" />
-
-Certifications (for reference):
-  - Google Cybersecurity Professional Certificate (Coursera, Aug 2024)
-  - Microsoft Azure AI Fundamentals — AI-100 (Nov 2025)
-  - GATE 2026 CS — Qualified
-===================================================================
--->
-
----
-
-<div align="center">
-  <sub><i>"There are 10 types of people in the world: those who understand binary and those who don't."</i></sub>
-</div>
+<p align="center"><sub>No strings attached.</sub></p>

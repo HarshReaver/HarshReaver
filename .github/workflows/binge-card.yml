@@ -1,0 +1,35 @@
+# Redraws the live parts of the README once a day: the Binge Log tile (latest titles from binge.harver.in)
+# and the LeetCode count in the achievement toasts. It commits only when one of them actually changed.
+name: Live README parts
+
+on:
+  schedule:
+    - cron: "23 2 * * *"   # 07:53 in Mumbai
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: live-readme
+  cancel-in-progress: false
+
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: "3.12"
+      - run: pip install fonttools==4.65.0 brotli==1.2.1 pillow==12.3.0
+      - run: python tools/build.py --now
+      - name: Commit what changed
+        run: |
+          if git diff --quiet -- assets/tile-binge.svg assets/achievements.svg assets/live.json; then echo "No change"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/tile-binge.svg assets/achievements.svg assets/live.json
+          git commit -m "Refresh the live README parts"
+          git push
