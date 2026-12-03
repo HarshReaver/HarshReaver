@@ -690,7 +690,7 @@ if __name__ == "__main__":
         jp_path = r"C:\Windows\Fonts\YuGothB.ttc"  # only for the one kanji in Off duty; skipped where it is missing
         jp = Font(jp_path, "j") if os.path.exists(jp_path) else None
         header(bold, semi)
-        for n, (seed, extra, east, speed) in enumerate([(3, "plane", True, 14), (5, "sweep", False, 16), (8, "", True, 12)], 1):
+        for n, (seed, extra, east, speed) in enumerate([(3, "plane", True, 14), (5, "", False, 16), (8, "", True, 12)], 1):
             divider(n, seed, extra, east, speed)
         for slug, text, fill, shadow in HEADS:
             button(bold, f"head-{slug}.svg", text, fill, shadow, 30)
